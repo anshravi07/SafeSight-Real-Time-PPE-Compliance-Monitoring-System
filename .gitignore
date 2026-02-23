@@ -1,0 +1,45 @@
+# ========================
+# Python
+# ========================
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+.env.*
+
+# ========================
+# Node / Frontend
+# ========================
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ========================
+# Project-specific
+# ========================
+models/*.pt
+models/*.onnx
+snapshots/*.jpg
+snapshots/*.png
+backend/database/*.db
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+Desktop.ini
